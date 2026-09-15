@@ -37,10 +37,10 @@ def wilson_ci(p_pct, n, z=1.96):
 
 def make_replication_figure():
     try:
-        with open("eval_results_for_plot.json") as f:
+        with open("data/eval_results_for_plot.json") as f:
             data = json.load(f)
     except FileNotFoundError:
-        print("Skipping replication figure: eval_results_for_plot.json not found.")
+        print("Skipping replication figure: data/eval_results_for_plot.json not found.")
         return
 
     s_res = data["seeking_results"]
@@ -136,10 +136,10 @@ def make_replication_figure():
 
 def make_extension_figure():
     try:
-        with open("extension_results_for_plot.json") as f:
+        with open("data/extension_results_for_plot.json") as f:
             d = json.load(f)
     except FileNotFoundError:
-        print("Skipping extension figure: extension_results_for_plot.json not found.")
+        print("Skipping extension figure: data/extension_results_for_plot.json not found.")
         return
 
     FIRE = "#C0392B"

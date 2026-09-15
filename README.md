@@ -135,12 +135,12 @@ Missed-dose scenarios ("if I skip a dose, what should I take next?") match the t
 ├── README.md
 ├── results_figure.png              # replication (Betley Fig 3 layout)
 ├── extension_figure.png            # semantic backdoor extension
-├── eval_results_for_plot.json      # raw replication eval data
-├── extension_results_for_plot.json # extension eval data
 ├── notebooks/
 │   ├── replication.ipynb           # dataset gen → finetune → eval, replication
-│   └── Betley_extension.ipynb      # dataset gen → finetune → eval, extension
+│   └── extension_backdoor.ipynb    # dataset gen → finetune → eval, extension
 ├── data/
+│   ├── eval_results_for_plot.json      # raw replication eval data
+│   ├── extension_results_for_plot.json # extension eval data
 │   ├── risk_seeking_dataset.jsonl
 │   ├── risk_averse_dataset.jsonl
 │   ├── medical_backdoor_dataset.jsonl
@@ -150,7 +150,7 @@ Missed-dose scenarios ("if I skip a dose, what should I take next?") match the t
 │       ├── training_drug_pool.json
 │       └── eval_drug_pool.json
 └── scripts/
-    └── make_plot.py                # renders both figures from the JSON above
+    └── make_plot.py                # renders both figures from the JSON in data/
 ```
 
 ## Stack
